@@ -1,0 +1,30 @@
+[
+  {
+    "id": "1",
+    "nombre": "MULTIMETRO DIGITAL",
+    "img": "img/Tester Multimetro Digital.jpeg",
+    "alt": "Imagen de Tester Multimetro Digital",
+    "precio": "$ 45.000"
+  },
+  {
+    "id": "2",
+    "nombre": "PINZA AMPEROMETRICA",
+    "img": "img/Pinza Amperométrica.jpeg",
+    "alt": "Imagen de Pinza Amperométrica",
+    "precio": "$ 50.000"
+  },
+  {
+    "id": "3",
+    "nombre": "FUENTE DE VOLTAJE REGULADA",
+    "img": "img/Fuente de Voltaje Regulada.jpeg",
+    "alt": "Imagen de Fuente de Voltaje Regulada",
+    "precio": "$ 150.000"
+  },
+  {
+    "id": "4",
+    "nombre": "OSCILOSCOPIO DIGITAL",
+    "img": "img/Osciloscopio Digital.jpeg",
+    "alt": "Imagen de Osciloscopio Digital",
+    "precio": "$360.000"
+  }
+]

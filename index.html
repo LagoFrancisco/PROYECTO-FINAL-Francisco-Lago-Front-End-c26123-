@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Popppins:ital,wght@0,100;0,400;0,600;0,700;0,800;1,100;1,400;1,600;1,700&display=swap"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+
+    <title>Document</title>
+  </head>
+  <body>
+    <header>
+      <div class="div-logo">
+        <a class="logo" href="./index.html"
+          ><img src="./img/image.png" width="300" alt="logo de tienda" />
+        </a>
+      </div>
+
+      <nav class="header-nav">
+        <ul>
+          <li>
+            <a href="./index.html">Inicio</a>
+          </li>
+          <li>
+            <a href="./pages/contacto.html">Contacto</a>
+          </li>
+          <!--👉 Agregar un link al carrito, con un ID para el contador -->
+          <li>
+            <a href="./pages/carrito.html" class="carrito-icono">
+              🛒<span id="contador-carrito">0</span></a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <h1 class="titulo-home text-secondary">
+        <em>Bienvenido a </em><br />"TECH VOLT Tienda de Electrónica"
+      </h1>
+      <p class="parrafo">
+        <em
+          >Su visita nos complace enormemente. TECH VOLT tienda de Electronica
+          es una empresa argentina con más de 20 años de trayectoria en la
+          provisión de equipos de medición y control para la industria. Desde
+          nuestros inicios, acompañamos a laboratorios, plantas industriales y
+          equipos técnicos en la selección e implementación de instrumentación
+          analítica de precisión. Nos dedicamos a la Venta de equipos de
+          medición.</em
+        ><br />
+        <br />
+        <strong
+          >Comuniquese con un Representante de Ventas de lunes a viernes, de
+          9:00 a 18:00 hs.</strong
+        >
+      </p>
+      <section>
+        <h2 class="titulo-productos"><strong>NUESTROS PRODUCTOS</strong></h2>
+
+        <!--👉 Agregar un ID al div, ahora lo necesitamos -->
+        <div id="contenedor-tarjetas" class="contenedor-tarjetas"></div>
+      </section>
+    </main>
+    <footer>
+      <p>
+        <em>© Sitio realizado por Francisco para Mi tienda de Electrónica</em>
+      </p>
+      <nav>
+        <ul class="footer-list">
+          <li><img src="./img/whatsapp.png" alt="logo de whatsapp" /></li>
+          <li><img src="./img/social.png" alt="logo de Instagram" /></li>
+        </ul>
+      </nav>
+    </footer>
+    <!--👉Agregar type module y enlace al index.js -->
+    <script src="./js/index.js" type="module"></script>
+  </body>
+</html>
